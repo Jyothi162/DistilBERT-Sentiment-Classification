@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Training checkpoints
+outputs/checkpoint-400/
+outputs/checkpoint-800/
+
+# Model files (optional)
+*.pt
+*.bin
+
+# Dataset files
+data/*.csv
+
+# Training outputs
+notebooks/outputs/
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
